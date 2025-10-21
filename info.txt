@@ -2,5 +2,3 @@ Roll: 2103119
 Name: ARIF FOYSAL BIN HAIDER
 Repository: https://github.com/TheObsidianEye-ARIF-FOYSAL/TheObsidianEye-ARIF-FOYSAL.github.io
 Live Portfolio: TheObsidianEye-ARIF-FOYSAL.github.io
-
-
